@@ -1,0 +1,1 @@
+export const EVENT_BASE_URL = "https://68c93982ceef5a150f63ed82.mockapi.io/events";
