@@ -9,7 +9,7 @@ const logos = [logo1, logo2, logo3, logo4, logo5, logo6]
 
 export const SupportersMarquee = () => {
   return (
-    <section className="relative bg-white dark:bg-gray-800 px-[6.2%] py-10">
+    <section className="relative bg-white dark:bg-gray-800 px-[6.2%] py-[10vh]">
       <style>{`
         @keyframes marquee {
           0% { transform: translateX(0%); }

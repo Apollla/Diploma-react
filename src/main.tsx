@@ -5,7 +5,6 @@ import { BrowserRouter, Route, Routes, Router } from "react-router-dom";
 import { About } from "./pages/About.tsx";
 import { Home } from "./pages/Home.tsx";
 import { UserContextProvider } from "./contexts/UserContext.tsx";
-import { Error } from "./pages/Error.tsx";
 import { Provider } from "react-redux";
 import { store } from "./lib/store.ts";
 import { Donate } from "./pages/Donate.tsx";
@@ -13,6 +12,8 @@ import { WhatWeDo } from "./pages/WhatWeDo.tsx";
 import { Media } from "./pages/Media.tsx";
 import { News } from "./pages/News.tsx";
 import { Event } from "./pages/Event.tsx";
+import { Error } from "./pages/Error.tsx";
+
 
 
 createRoot(document.getElementById("root")!).render(

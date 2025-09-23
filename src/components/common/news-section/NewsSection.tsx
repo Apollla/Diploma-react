@@ -18,7 +18,7 @@ export const NewsSection = () => {
 
   return (
     <section className="max-w-[1440px] mx-auto dark:bg-gray-800 text-white">
-      <div className="mx-auto px-[6.2%] py-[4%]">
+      <div className="mx-auto px-[6.2%] py-[4vh]">
         <h2 className="text-3xl text-black dark:text-white font-bold mb-8 text-left">
           Read Our News
         </h2>

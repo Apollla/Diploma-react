@@ -124,8 +124,8 @@ export const AboutPage = () => {
 <SupportersMarquee />
 </div>
 
-<section className="px-[10%] py-[6%] bg-white dark:bg-gray-800">
-  <div className="mx-auto max-w-[1440px] text-center">
+<section className="mx-auto max-w-[1440px] bg-white dark:bg-gray-800">
+  <div className="px-[10%] py-[5vh] text-center">
     <h2 className="text-3xl md:text-4xl font-bold text-[#111827] dark:text-white mb-12">Awards &amp; Recognitions</h2>
     <div className="mx-auto max-w-[1150px] grid grid-cols-4 gap-y-10 gap-x-[12%] [@media(max-width:1053px)]:grid-cols-2 [@media(max-width:440px)]:grid-cols-1">
       <div className="flex flex-col items-center max-w-[133px] mx-auto text-center">
@@ -157,7 +157,7 @@ export const AboutPage = () => {
 </section>
 
 <section className="mx-auto max-w-[1440px] bg-white dark:bg-gray-800">
-  <div className="px-[6.9%]">
+  <div className="px-[6.9%] pb-[10vh] pt-[4vh]">
     <div className="mx-auto max-w-[1280px] bg-black rounded-lg text-white p-[4%]">
       <div className="flex flex-col lg:flex-row lg:items-center lg:gap-[3.3vw]">
         <div className="w-full lg:flex-1 text-left">
@@ -203,7 +203,7 @@ export const AboutPage = () => {
 </section>
 
 <section className="max-w-[1440px] mx-auto">
-    <div className="w-full flex justify-center px-[6.2%] py-[6.67vw] ">
+    <div className="w-full flex justify-center px-[6.2%] pb-[10vh] pt-[4vh]">
   <div className="w-full max-w-[1280px] flex flex-col items-center">
     <h2 className="text-3xl font-bold text-center mb-2 text-gray-900 dark:text-white">
       Meet our team
@@ -213,7 +213,7 @@ export const AboutPage = () => {
       varius enim in eros elementum tristique.
     </p>
 
-    <div className="grid w-full justify-center gap-y-10 gap-x-[30px] sm:grid-cols-[repeat(auto-fit,minmax(260px,1fr))]">
+    <div className="grid w-full justify-center gap-y-10 gap-x-[30px] sm:grid-cols-[repeat(auto-fit,minmax(260px,1fr))] ">
       {team.map((member) => (
         <div
           key={member.id}

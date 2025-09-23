@@ -4,7 +4,7 @@ import { NewsPage } from "../components/pages/news/NewsPage"
 
 export const News = () => {
   return (
-    <div className='max-w-[1440px] mx-auto'>
+    <div className='dark:bg-gray-800 mx-auto'>
       <HeaderController />
       <NewsPage />
       <FooterController/>

@@ -6,7 +6,7 @@ export const DonateSection =() =>{
   const [open, setOpen] = useState(false);
 
   return(
-    <div className="mb-[6.25%] mt-[6.25%] ml-[6.2%] mr-[6.2%]">
+    <div className="mb-[10vh] mt-[10vh] ml-[6.2%] mr-[6.2%]">
           <div
             className="relative w-full bg-cover bg-center flex items-center justify-center rounded-lg "
             style={{ backgroundImage: `url(${ContributeImage})` }}

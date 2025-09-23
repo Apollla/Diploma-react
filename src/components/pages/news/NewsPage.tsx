@@ -20,10 +20,10 @@ export const NewsPage = () => {
   if (!post) return <div className="text-center py-10">Post not found</div>;
 
   return (
-    <article className="max-w-[1440px] mx-auto px-[6.2%] py-[6vw]">
-      <p className="text-gray-500 text-center mb-4">{post.data}</p>
+    <article className="dark:text-white dark:bg-gray-800 max-w-[1440px] mx-auto px-[6.2%] py-[4%]">
+      <p className="text-gray-500 text-center mb-4 dark:text-white">{post.data}</p>
       <h1 className="text-4xl font-bold text-center mb-3">{post.header.trim()}</h1>
-      <p className="text-gray-600 text-center mb-6">{post.underHeader}</p>
+      <p className="text-gray-600 text-center mb-6 dark:text-white">{post.underHeader}</p>
 
       <img
         src={post.img}

@@ -11,9 +11,9 @@ export const DonatePage = () => {
   const [activeTab, setActiveTab] = useState("overview");
 
   return (
-    <div>
+    <div className="max-w-[1440px] mx-auto">
    <section className="w-full bg-[#f5fbf7] dark:bg-gray-800">
-  <div className="w-full px-[6.2%] max-w-[1440px] mx-auto py-[4%]">
+  <div className="w-full px-[6.2%] pt-[5vh] pb-[9vh]">
     <div className="flex flex-row max-[820px]:flex-col items-center max-[820px]:items-start gap-[4.9%]">
       <div className="flex-1 max-w-[600px] w-full">
         <div className="flex items-center">
@@ -50,7 +50,7 @@ export const DonatePage = () => {
   </div>
 </section>
 
-<section className="max-w-[1440px] mx-auto px-[6.2%] py-16 bg-white dark:bg-gray-800">
+<section className="px-[6.2%] py-[8vh] bg-white dark:bg-gray-800">
   <div className="flex flex-col gap-8 md:flex-row md:gap-16">
     <div className="md:w-1/2">
       <h2 className="text-3xl font-bold mb-6 dark:text-white">

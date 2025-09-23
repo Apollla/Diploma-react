@@ -6,14 +6,12 @@ import water from "../../../assets/png/water-sustainability.png";
 import animal from "../../../assets/png/animal-safety.png";
 import bio from "../../../assets/png/biodiversity.png";
 
-
-
 export const WhatWeDoPage = () => {
 
   return (
     <div>
-      <section className="w-full bg-white dark:bg-gray-800">
-  <div className="w-full px-[6.2%] max-w-[1440px] mx-auto py-[4%]">
+      <section className="w-full bg-white dark:bg-gray-800 max-w-[1440px] mx-auto">
+  <div className="w-full px-[6.2%] py-[4vh]">
     <div className="flex flex-row max-[820px]:flex-col items-center max-[820px]:items-start gap-[4.9%]">
       <div className="flex-1 max-w-[600px] w-full">
         <div className="flex items-center">
@@ -49,9 +47,9 @@ export const WhatWeDoPage = () => {
   </div>
 </section>
 
-<section className="max-w-[1440px]">
-<div className="bg-[#f5faf7] dark:bg-gray-800 px-[6.2%] py-[6.9%]">
-  <div className="mx-auto max-w-[1440px]">
+<section className="max-w-[1440px] mx-auto">
+<div className="bg-[#f5faf7] dark:bg-gray-800 px-[6.2%] py-[4vh]">
+
     <h2 className="text-3xl md:text-4xl font-bold text-[#111827] dark:text-white mb-12">
       What we do for the environment
     </h2>
@@ -118,7 +116,7 @@ export const WhatWeDoPage = () => {
       </div>
     </div>
   </div>
-  </div>
+
 </section>
     </div>
   )

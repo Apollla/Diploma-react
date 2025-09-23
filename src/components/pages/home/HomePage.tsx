@@ -32,8 +32,8 @@ export const HomePage = () => {
   </div>
 </div>
 
-
-<section className="w-full px-[6.2%] max-w-[1440px] mx-auto py-[6%]">
+<div className="max-w-[1440px] mx-auto">
+<section className="w-full px-[6.2%] py-[10vh]">
   <div
     className="
       flex
@@ -97,7 +97,7 @@ export const HomePage = () => {
   </div>
 </section>
 
-<section className="w-full bg-[#f4f8f4] dark:bg-gray-800 py-[6%]">
+<section className="w-full bg-[#f4f8f4] dark:bg-gray-800 py-[10vh]">
   <div className="max-w-[1440px] mx-auto px-[6.2%]">
     <div className="flex flex-col md:flex-row items-center md:items-start gap-[6%]">
       <div className="flex-1 max-w-[640px]">
@@ -187,6 +187,7 @@ export const HomePage = () => {
     </div>
   </div>
 </section>
+</div>
 </div>
   )
 }

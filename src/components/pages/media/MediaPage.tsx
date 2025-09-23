@@ -21,8 +21,8 @@ export const MediaPage = () => {
   }, []);
 
   return (
-<section className="w-full bg-white dark:bg-gray-800">
-  <div className="w-full px-[6.2%] max-w-[1440px] mx-auto py-[4%]">
+<section className="w-full bg-[#f5fbf7] dark:bg-gray-800 max-w-[1440px]  mx-auto">
+  <div className="w-full px-[6.2%] pt-[4vh] pb-[8vh]">
     <div className="flex flex-row max-[820px]:flex-col items-start gap-[4.9%]">
       <div className="flex-1 max-w-[600px] w-full">
         <div className="flex items-center">

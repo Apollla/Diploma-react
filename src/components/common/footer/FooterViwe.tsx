@@ -1,7 +1,17 @@
 import { FOOTER_NAVIGATION } from "../../../constants/navigations"
 import LogoWhite from "../../../assets/svg/logo-white.svg"
+import { useState } from "react";
 
 export const FooterView = () => {
+  const [email, setEmail] = useState("");
+  const [submitted, setSubmitted] = useState(false);
+
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    if (!email) return;
+    setSubmitted(true);
+  };
+
   return (
     <footer className="bg-black text-white px-4 sm:px-6 md:px-8 py-10 sm:py-12">
       <div className="max-w-7xl mx-auto flex flex-col xl:flex-row xl:items-start justify-between gap-10 xl:gap-16">
@@ -41,12 +51,35 @@ export const FooterView = () => {
           </div>
         </div>
         <div className="w-full xl:w-auto flex flex-col items-center xl:items-start">
-          <h3 className="text-2xl md:text-3xl font-bold mb-6 text-center xl:text-left">Subscribe to get latest updates</h3>
-          <form className="w-full max-w-md flex flex-col sm:flex-row items-center">
-            <input type="email" placeholder="Your e-mail" className="flex-1 w-full px-4 py-3 mb-3 sm:mb-0 bg-transparent border border-white rounded-md sm:rounded-l-md sm:rounded-r-none placeholder-gray-400 text-white focus:outline-none focus:ring-2 focus:ring-white" />
-            <button type="submit" className="w-full sm:w-auto bg-white text-black px-6 py-3 rounded-md sm:rounded-l-none sm:rounded-r-md font-medium hover:bg-gray-200 transition">Subscribe</button>
-          </form>
-        </div>
+      <h3 className="text-2xl md:text-3xl font-bold mb-6 text-center xl:text-left">
+        Subscribe to get latest updates
+      </h3>
+
+      <form
+        onSubmit={handleSubmit}
+        className="w-full max-w-md flex flex-col sm:flex-row items-center"
+      >
+        <input
+          type="email"
+          placeholder="Your e-mail"
+          value={submitted ? "Thank you for subscribing!" : email}
+          onChange={(e) => setEmail(e.target.value)}
+          readOnly={submitted}
+          className={`flex-1 w-full px-4 py-3 mb-3 sm:mb-0 ${
+            submitted
+              ? "bg-green-500 text-white placeholder-white border-green-500 focus:ring-green-500"
+              : "bg-transparent text-white border-white placeholder-gray-400 focus:ring-white"
+          } border rounded-md sm:rounded-l-md sm:rounded-r-none focus:outline-none focus:ring-2`}
+        />
+        <button
+          type="submit"
+          disabled={submitted}
+          className="w-full sm:w-auto bg-white text-black px-6 py-3 rounded-md sm:rounded-l-none sm:rounded-r-md font-medium hover:bg-gray-200 transition disabled:opacity-50"
+        >
+          Subscribe
+        </button>
+      </form>
+    </div>
       </div>
     </footer>
   )

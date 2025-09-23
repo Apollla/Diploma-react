@@ -5,7 +5,7 @@ import { EventPage } from "../components/pages/events/EventPage"
 
 export const Event = () => {
   return(
-    <div className='max-w-[1440px] mx-auto'>
+    <div className='dark:bg-gray-800 mx-auto'>
     <HeaderController />
     <EventPage />
     <FooterController />
